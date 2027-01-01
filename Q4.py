@@ -1,13 +1,10 @@
-A = float(input("Enter A: "))
-B = float(input("Enter B: "))
-C = float(input("Enter C: "))
-
-Largest = A
-
-if B > Largest:
-    Largest = B
-
-if C > Largest:
-    Largest = C
-
-print(Largest)
+A = int(input("Enter the first number : "))
+B = int(input("Enter the second number : "))
+C = int(input("Enter the third number : "))
+print("-"*30)
+if A >= B and A >= C:
+   print("the largest number is ",A)
+elif B >= C:
+    print("the largest number is ",B)
+else: 
+    print("the largest number is ",C)
